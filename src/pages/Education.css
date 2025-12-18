@@ -1,0 +1,133 @@
+.education-page {
+  min-height: 100vh;
+  background-color: #fdfcf7;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 160px; 
+  padding-bottom: 50px;
+  position: relative;
+}
+
+.education-header {
+  font-weight: 600;
+  font-size: 2.5rem;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.education-header::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #FFD700;
+  margin: 10px auto 0 auto;
+}
+
+.education-flex {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+}
+
+.timeline-column {
+  flex: 1 1 55%;
+  position: relative;
+  padding-left: 40px; 
+}
+
+.timeline-column::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 25px;
+  width: 4px;
+  background-color: #FFD700;
+  border-radius: 2px;
+  z-index: 0;
+}
+
+.timeline-card {
+  display: flex;
+  width: 100%;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  background-color: #fff;
+  padding: 20px;
+  position: relative; 
+}
+
+.timeline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.timeline-card-content {
+  display: flex;
+  align-items: center;
+}
+
+.timeline-dot {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 3px solid #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1a1a1a;
+  font-size: 1.3rem;
+  margin-right: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-content-left {
+  text-align: left;
+}
+
+.timeline-year { font-weight: 500; font-size: 0.95rem; color: #555; }
+.timeline-course { font-weight: 600; font-size: 1.25rem; margin: 4px 0; }
+.timeline-school, .timeline-association, .timeline-achievements li { font-weight: 400; color: #333; margin: 2px 0; }
+.timeline-achievements { padding-left: 20px; }
+
+.projects-column {
+  flex: 1 1 40%;
+}
+
+.project-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.project-header { font-weight: 600; font-size: 1.5rem; margin-bottom: 15px; }
+.project-list { list-style-type: disc; padding-left: 20px; }
+.project-list li { margin-bottom: 8px; }
+
+@media (max-width: 992px) {
+  .education-flex {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .timeline-card-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .timeline-dot {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+}
